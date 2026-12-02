@@ -12,8 +12,6 @@ Outside work, I build security tools and community software, mostly in **Python*
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Project Atlas**](https://github.com/lotaagulue/project-atlas) | Attack surface management + threat intel dashboard. Aggregates Shodan, VirusTotal, AbuseIPDB, OTX, and crt.sh into normalized **Assets** and **Findings** views. | Python |
-| [**SIEM Lite**](https://github.com/lotaagulue/SIEM-LITE) | Lightweight real-time SIEM with live log monitoring, pattern-based threat detection, alert rules, and IP threat scoring. | Python · React · Supabase · Vercel |
 | [**Somfound**](https://github.com/lotaagulue/somfound) | Community reporting map for villages in South-East Nigeria. Residents report safety, infrastructure, and community news by SMS or web. | Python |
 | [**Opportunity Knocks**](https://github.com/lotaagulue/opportunity-knocks) | Published Chrome extension that adds real NFL usage data to ESPN fantasy leagues (this repo is for public issues). | Chrome extension |
 
