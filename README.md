@@ -4,20 +4,21 @@
 
 I'm in UnitedHealth Group's Cybersecurity Development Program, currently on the IAM Cloud Engineering MFA team. I work across Microsoft Entra ID tenants (including GCC High) and am rolling out phishing-resistant passkeys at enterprise scale. Before identity, I built security automation in Python and Splunk SOAR, managed endpoints at scale with Tanium, and ran third-party risk and security awareness programs.
 
-Outside work, I build security tools and community software, mostly in **Python**, with **TypeScript/React** and **Supabase** on the front end.
+Outside work, I practice in security home labs and build community software, mostly in **Python**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lota--agulue-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lota-agulue)
 
-## 🛡️ Featured projects
+## 🔐 Security labs
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Somfound**](https://github.com/lotaagulue/somfound) | Community reporting map for villages in South-East Nigeria. Residents report safety, infrastructure, and community news by SMS or web. | Python |
-| [**Opportunity Knocks**](https://github.com/lotaagulue/opportunity-knocks) | Published Chrome extension that adds real NFL usage data to ESPN fantasy leagues (this repo is for public issues). | Chrome extension |
+- [**Virtual Linux Security Lab**](https://github.com/lotaagulue/Virtual-Linux-Security-Lab): home lab with Kali Linux, Ubuntu, and Metasploitable on VirtualBox
+- [**Password Cracking on Linux**](https://github.com/lotaagulue/Password-Cracking-on-Linux): cracking Linux password hashes with John the Ripper
+- [**Cybersecurity Python Projects**](https://github.com/lotaagulue/Cybersecurity-Python-Projects): ciphers, password hashing, Nmap scanning, and WHOIS in Python
 
-**Security labs:** [Virtual Linux Security Lab](https://github.com/lotaagulue/Virtual-Linux-Security-Lab) · [Password Cracking on Linux](https://github.com/lotaagulue/Password-Cracking-on-Linux) · [Cybersecurity Python Projects](https://github.com/lotaagulue/Cybersecurity-Python-Projects)
+## 🌍 Community & side projects
 
-**Other:** [Tiny App Dash (RenderATL 2025)](https://github.com/lotaagulue/Tiny-App-Dash---RenderATL) · [FastAPI boilerplate](https://github.com/lotaagulue/fastapi-python-boilerplate)
+- [**Somfound**](https://github.com/lotaagulue/somfound): community reporting map for villages in South-East Nigeria, where residents report safety, infrastructure, and news by SMS or web
+- [**Opportunity Knocks**](https://github.com/lotaagulue/opportunity-knocks): published Chrome extension that adds NFL usage data to ESPN fantasy leagues
+- [**Tiny App Dash**](https://github.com/lotaagulue/Tiny-App-Dash---RenderATL): 10 mini Python apps and games built at RenderATL 2025
 
 ## 🧰 What I work with
 
